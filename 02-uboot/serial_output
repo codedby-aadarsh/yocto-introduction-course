@@ -1,0 +1,52 @@
+u-boot/build on  assignment2yocto [✘?] 
+❯ qemu-system-aarch64 \
+    -machine virt \
+    -cpu cortex-a57 \
+    -nographic \
+    -bios u-boot.bin
+
+U-Boot 2022.07-00001-g142c9fac09c-dirty (Dec 18 2026 - 23:30:37 +0530)
+
+DRAM:  128 MiB
+Core:  47 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from Flash... *** Warning - bad CRC, using default environment
+
+In:    pl011@9000000
+Out:   pl011@9000000
+Err:   pl011@9000000
+Net:   eth0: virtio-net#32
+Hit any key to stop autoboot:  0 
+starting USB...
+No working controllers found
+USB is stopped. Please issue 'usb start' first.
+scanning bus for devices...
+
+Device 0: unknown device
+
+Device 0: unknown device
+
+Device 0: unknown device
+starting USB...
+No working controllers found
+BOOTP broadcast 1
+DHCP client bound to address 10.0.2.15 (10 ms)
+Using virtio-net#32 device
+TFTP from server 10.0.2.2; our IP address is 10.0.2.15
+Filename 'boot.scr.uimg'.
+Load address: 0x40200000
+Loading: *
+TFTP error: 'Access violation' (2)
+Not retrying...
+BOOTP broadcast 1
+DHCP client bound to address 10.0.2.15 (2 ms)
+Using virtio-net#32 device
+TFTP from server 10.0.2.2; our IP address is 10.0.2.15
+Filename 'boot.scr.uimg'.
+Load address: 0x40400000
+Loading: *
+TFTP error: 'Access violation' (2)
+Not retrying...
+=> quit 
+Unknown command 'quit' - try 'help'
+=> 
